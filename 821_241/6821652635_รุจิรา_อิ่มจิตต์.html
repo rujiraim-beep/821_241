@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>สมัครสมาชิก</title>
+</head>
+<body>
+    <h1>สมัครสมาชิก</h1>
+    <form>
+        <p>
+            <label for="email">อีเมล * (Required)</label><br>
+            <input type="email" id="email" name="email" placeholder="กรุณาระบุอีเมล" required>
+        </p>
+
+        <p>
+            <label for="password">รหัสผ่าน * (Required)</label><br>
+            <input type="password" id="password" name="password" placeholder="กรุณาระบุรหัสผ่าน" required>
+        </p>
+
+        <p>
+            <label for="confirm_password">ยืนยันรหัสผ่าน</label><br>
+            <input type="password" id="confirm_password" name="confirm_password" placeholder="กรุณาระบุรหัสผ่าน" required>
+        </p>
+
+        <p>
+            <label for="firstname">ชื่อ * (Required)</label><br>
+            <input type="text" id="firstname" name="firstname" placeholder="กรุณาระบุชื่อ" required>
+        </p>
+
+        <p>
+            <label for="lastname">นามสกุล * (Required)</label><br>
+            <input type="text" id="lastname" name="lastname" placeholder="กรุณาระบุนามสกุล" required>
+        </p>
+
+        <p>
+            <label>เพศ</label><br>
+            <input type="radio" id="none" name="gender" value="none" checked>
+            <label for="none">ไม่ระบุ</label>
+            
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">เพศชาย</label>
+            
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">เพศหญิง</label>
+        </p>
+
+        <p>
+            <label for="birthdate">วันเกิด</label><br>
+            <input type="text" id="birthdate" name="birthdate" placeholder="กรุณาระบุวันเกิด">
+        </p>
+
+        <p>
+            <label for="phone">เบอร์โทร</label><br>
+            <input type="tel" id="phone" name="phone" placeholder="กรุณาระบุเบอร์โทรเฉพาะตัวเลขเท่านั้น">
+        </p>
+
+        <p>
+            <button type="submit">ยืนยันการสมัคร</button>
+        </p>
+
+        <p>
+            <a href="#">เข้าสู่ระบบ</a>
+        </p>
+    </form>
+</body>
+</html>
+
